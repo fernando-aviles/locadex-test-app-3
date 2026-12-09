@@ -1,0 +1,12 @@
+{
+  "framework": "next-app",
+  "defaultLocale": "en-US",
+  "locales": [
+    "es"
+  ],
+  "files": {
+    "gt": {
+      "output": "public/_gt/[locale].json"
+    }
+  }
+}
