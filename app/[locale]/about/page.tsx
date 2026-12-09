@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "gt-next/link";
 import { shared } from "../strings";
 import { aboutStrings } from "./strings";
 
